@@ -2,8 +2,7 @@ from flask import Flask, render_template, request, redirect, url_for
 from flask_sqlalchemy import SQLAlchemy
 
 app = Flask(__name__)
-
-app.config['SQLALCHEMY_DATABASE_URI'] = 'postgresql://postgres:2724@localhost/task_manager'
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///task_manager.db'
 
 db = SQLAlchemy(app)
 
